@@ -1,0 +1,16 @@
+smart-portfolio-generator/
+│
+├── public/
+│   └── favicon.svg
+│
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+├── README.md
+├── LICENSE
+└── .gitignore
